@@ -113,6 +113,43 @@ JDK 11: `C:\Program Files\BellSoft\LibericaJDK-11-Full`. SDK:
 - Часы DT40 — июнь 2024, поэтому фильтры «Сегодня/7 дней/30 дней» дают пустой список
   при документах от 2026 — не баг фильтра, а сбитые часы (включить автодату).
 
+## Обмен с POSCloud Server (сделано 26.11.2026)
+
+Прямой обмен по сети вместо общих папок: Android-песочница не даёт двум
+приложениям видеть файлы друг друга (проверено: чужие файлы в `Download` не видны,
+`EACCES` на чтение/изменение/переименование), поэтому POSCloud-клиент на ТСД не нужен.
+
+- **Клиент:** `PosCloudApi.kt` — `/pair`, `/whoami`, `/list`, `/download`, `/upload`,
+  `/delete`; TLS с проверкой SHA-256 отпечатка в TrustManager.
+- **Настройки:** `PosCloudSettings.kt` (SharedPreferences) + провижининг файлом
+  `Android/data/ru.posterminal/files/poscloud.json` (пример — `docs/provisioning-example.json`).
+- **Экран:** `SyncActivity.kt` («Обмен» в шапке журнала): подключение по коду,
+  проверка связи, приём из `tsd/in`, отправка в `tsd/out`.
+- **Выгрузка:** `DocumentWriter.kt` собирает JSON с `qtyFact` и флагами;
+  `DocumentDb.state/pendingUpload/markUploaded`.
+- В манифесте: `INTERNET`, `usesCleartextTraffic`, активность `SyncActivity`.
+
+### Проверено на живом сервере (193.7.203.222:8090)
+
+- `/pair` по коду подключения → токен устройства `POSTerminal-DT40`;
+- `/whoami` → пользователь `rezLinux`; `/list` → 206 файлов;
+- файл, положенный в `E:\Cloud\POSCloud\tsd\in\`, доехал до сервера десктоп-клиентом
+  и импортирован ТСД («~ ИНВ-000125 (5 строк)»), после импорта удалён с сервера —
+  десктоп-клиент убрал его и локально;
+- результат `ИНВ-000123` ушёл в `tsd/out/<uuid>.json` и появился в
+  `E:\Cloud\POSCloud\tsd\out\` с `qtyFact`, `terminalId=DT40-8d78c1e5`,
+  `workStarted=true`.
+
+### Грабли
+
+- **На ТСД не было сети** (Wi-Fi выключен, `Network is unreachable`) — проверяли через
+  `adb reverse tcp:18090 tcp:18090` + локальный релей `build/relay.py` на ПК.
+  Для реальной работы нужен Wi-Fi/мобильная сеть на терминале.
+- `/whoami` отдаёт `{"user","name"}`, а не `userName` — парсить `name`.
+- В `HttpURLConnection` нельзя ставить заголовки после `connect()`: отпечаток
+  проверяется в `TrustManager`, а не после подключения.
+- Часы ТСД по-прежнему 2024 год → `startedAt` в выгрузке неверный.
+- Код подключения одноразовый: после успешного `/pair` приложение его стирает.
 ## Правила совместной работы (важно)
 
 - Пользователь правит код в **GIGA IDE** (там же GigaCode AI). APK собирает ТОЛЬКО

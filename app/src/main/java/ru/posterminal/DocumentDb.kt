@@ -431,6 +431,45 @@ class DocumentDb(context: Context) :
         }
     }
 
+    /** Состояние документа для выгрузки: признаки и отметки времени. */
+    fun state(id: String): DocState? {
+        readableDatabase.rawQuery(
+            "SELECT work_started, started_at, collection_finished, finished_at, terminal_id, uploaded_to_1c" +
+                " FROM documents WHERE uuid = ?",
+            arrayOf(id)
+        ).use { c ->
+            if (c.moveToNext()) {
+                return DocState(
+                    workStarted = c.getInt(0) == 1,
+                    startedAt = if (c.isNull(1)) null else c.getString(1),
+                    collectionFinished = c.getInt(2) == 1,
+                    finishedAt = if (c.isNull(3)) null else c.getString(3),
+                    terminalId = if (c.isNull(4)) null else c.getString(4),
+                    uploaded = c.getInt(5) == 1
+                )
+            }
+        }
+        return null
+    }
+
+    /** Документы, у которых есть посчитанный факт и которые ещё не отправлены в 1С. */
+    fun pendingUpload(): List<String> {
+        val out = ArrayList<String>()
+        readableDatabase.rawQuery(
+            "SELECT uuid FROM documents WHERE uploaded_to_1c = 0" +
+                " AND EXISTS (SELECT 1 FROM items i WHERE i.uuid = documents.uuid AND i.qty_fact IS NOT NULL)",
+            null
+        ).use { c -> while (c.moveToNext()) out.add(c.getString(0)) }
+        return out
+    }
+
+    /** Отмечает документ как выгруженный в 1С. */
+    fun markUploaded(id: String) {
+        writableDatabase.execSQL(
+            "UPDATE documents SET uploaded_to_1c = 1, updated_at = ? WHERE uuid = ?",
+            arrayOf<Any?>(nowIso(), id)
+        )
+    }
     // -------------------------------------------------------------- признаки
 
     /** Ставит признак начала работы и запоминает терминал и время. */

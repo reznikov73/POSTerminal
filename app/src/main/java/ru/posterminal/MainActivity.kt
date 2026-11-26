@@ -95,6 +95,7 @@ class MainActivity : Activity() {
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
 
         titleRow.addView(smallButton("Файл") { pickFiles() })
+        titleRow.addView(smallButton("Обмен") { startActivity(Intent(this@MainActivity, SyncActivity::class.java)) })
         titleRow.addView(smallButton("Папка") { importInbox() })
         root.addView(titleRow)
 
