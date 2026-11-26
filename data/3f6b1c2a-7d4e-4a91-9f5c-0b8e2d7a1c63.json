@@ -1,0 +1,118 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "3f6b1c2a-7d4e-4a91-9f5c-0b8e2d7a1c63",
+  "number": "ИНВ-000123",
+  "date": "2026-11-26",
+  "title": "Инвентаризация товаров на складе",
+  "warehouse": {
+    "code": "СК-01",
+    "name": "Основной склад"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000123",
+      "name": "Гвоздь строительный 3,0×70 мм",
+      "article": "GV-3070",
+      "unit": "шт",
+      "qtyAccount": 1200,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000015",
+        "4600000000022"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000124",
+      "name": "Гвоздь строительный 4,3×50 мм",
+      "article": "GV-4350",
+      "unit": "шт",
+      "qtyAccount": 800,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000039"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000201",
+      "name": "Шуруп универсальный 4×40 мм (весовой)",
+      "article": "SH-4040",
+      "unit": "г",
+      "qtyAccount": 15000,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000046"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000315",
+      "name": "Анкер клиновой 8×80 мм",
+      "article": "AN-0808",
+      "unit": "шт",
+      "qtyAccount": 240,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000053",
+        "4600000000060",
+        "4600000000077"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000402",
+      "name": "Плитка керамическая «Белая» 200×200 мм",
+      "article": "PL-0001",
+      "unit": "шт",
+      "qtyAccount": 96,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000084"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000510",
+      "name": "Круг отрезной 125×1,2 мм",
+      "article": "KR-0012",
+      "unit": "шт",
+      "qtyAccount": 150,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000091",
+        "4600000000107"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000611",
+      "name": "Грунтовка глубокого проникновения 10 л",
+      "article": "GR-2500",
+      "unit": "шт",
+      "qtyAccount": 42,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000114"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000702",
+      "name": "Лампа светодиодная E27 10 Вт",
+      "article": "LM-0007",
+      "unit": "шт",
+      "qtyAccount": 300,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000000121"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "79798df2-f041-4da3-9642-0eea7c6262a2",
+  "number": "ИНВ-000129",
+  "date": "2026-11-21",
+  "title": "Инвентаризация ТМЦ",
+  "warehouse": {
+    "code": "СК-01",
+    "name": "Основной склад"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000129",
+      "name": "Сифон гибкий 1 1/4 дюйма",
+      "article": "SF-114",
+      "unit": "шт",
+      "qtyAccount": 43,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001500",
+        "4600000001517"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000133",
+      "name": "Эмаль ПФ-115 белая 1,9 кг",
+      "article": "PF-115W",
+      "unit": "шт",
+      "qtyAccount": 91,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001524",
+        "4600000001531"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000137",
+      "name": "Саморез по дереву 3,5×35 мм",
+      "article": "SR-3535",
+      "unit": "шт",
+      "qtyAccount": 3931,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001548"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000141",
+      "name": "Диск шлифовальный 125 мм, Р80",
+      "article": "DS-0125",
+      "unit": "шт",
+      "qtyAccount": 146,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001555"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000145",
+      "name": "Скотч упаковочный 48 мм×66 м",
+      "article": "SK-4866",
+      "unit": "шт",
+      "qtyAccount": 562,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001562",
+        "4600000001579"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000149",
+      "name": "Шпаклёвка финишная 25 кг",
+      "article": "SP-2500",
+      "unit": "шт",
+      "qtyAccount": 19,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001586",
+        "4600000001593"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000153",
+      "name": "Гайка М8 оцинкованная",
+      "article": "NT-M8",
+      "unit": "шт",
+      "qtyAccount": 5543,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001609",
+        "4600000001616"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000157",
+      "name": "Шайба М8",
+      "article": "WS-M8",
+      "unit": "шт",
+      "qtyAccount": 4184,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001623"
+      ]
+    },
+    {
+      "line": 9,
+      "code": "000161",
+      "name": "Кабель-канал 20×10 мм, 2 м",
+      "article": "KK-2010",
+      "unit": "шт",
+      "qtyAccount": 74,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001630"
+      ]
+    },
+    {
+      "line": 10,
+      "code": "000165",
+      "name": "Уголок ПП 25 мм 90°",
+      "article": "PP-2590",
+      "unit": "шт",
+      "qtyAccount": 559,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001647"
+      ]
+    },
+    {
+      "line": 11,
+      "code": "000169",
+      "name": "Уровень строительный 60 см",
+      "article": "UR-0060",
+      "unit": "шт",
+      "qtyAccount": 39,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001654"
+      ]
+    },
+    {
+      "line": 12,
+      "code": "000173",
+      "name": "Анкер клиновой 8×80 мм",
+      "article": "AN-0808",
+      "unit": "шт",
+      "qtyAccount": 423,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001661",
+        "4600000001678",
+        "4600000001685"
+      ]
+    },
+    {
+      "line": 13,
+      "code": "000177",
+      "name": "Кабель ВВГнг 3×1,5 (бухта 100 м)",
+      "article": "KV-3150",
+      "unit": "шт",
+      "qtyAccount": 12,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001692",
+        "4600000001708"
+      ]
+    },
+    {
+      "line": 14,
+      "code": "000181",
+      "name": "Кран шаровой 1/2 дюйма",
+      "article": "KR-1220",
+      "unit": "шт",
+      "qtyAccount": 141,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001715",
+        "4600000001722"
+      ]
+    }
+  ]
+}

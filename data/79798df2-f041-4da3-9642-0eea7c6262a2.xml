@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="79798df2-f041-4da3-9642-0eea7c6262a2">
+  <number>ИНВ-000129</number>
+  <date>2026-11-21</date>
+  <title>Инвентаризация ТМЦ</title>
+  <warehouse code="СК-01">Основной склад</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000129</code>
+      <name>Сифон гибкий 1 1/4 дюйма</name>
+      <article>SF-114</article>
+      <unit>шт</unit>
+      <qtyAccount>43</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001500</barcode>
+        <barcode>4600000001517</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000133</code>
+      <name>Эмаль ПФ-115 белая 1,9 кг</name>
+      <article>PF-115W</article>
+      <unit>шт</unit>
+      <qtyAccount>91</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001524</barcode>
+        <barcode>4600000001531</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000137</code>
+      <name>Саморез по дереву 3,5×35 мм</name>
+      <article>SR-3535</article>
+      <unit>шт</unit>
+      <qtyAccount>3931</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001548</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000141</code>
+      <name>Диск шлифовальный 125 мм, Р80</name>
+      <article>DS-0125</article>
+      <unit>шт</unit>
+      <qtyAccount>146</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001555</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000145</code>
+      <name>Скотч упаковочный 48 мм×66 м</name>
+      <article>SK-4866</article>
+      <unit>шт</unit>
+      <qtyAccount>562</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001562</barcode>
+        <barcode>4600000001579</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>6</line>
+      <code>000149</code>
+      <name>Шпаклёвка финишная 25 кг</name>
+      <article>SP-2500</article>
+      <unit>шт</unit>
+      <qtyAccount>19</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001586</barcode>
+        <barcode>4600000001593</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>7</line>
+      <code>000153</code>
+      <name>Гайка М8 оцинкованная</name>
+      <article>NT-M8</article>
+      <unit>шт</unit>
+      <qtyAccount>5543</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001609</barcode>
+        <barcode>4600000001616</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>8</line>
+      <code>000157</code>
+      <name>Шайба М8</name>
+      <article>WS-M8</article>
+      <unit>шт</unit>
+      <qtyAccount>4184</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001623</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>9</line>
+      <code>000161</code>
+      <name>Кабель-канал 20×10 мм, 2 м</name>
+      <article>KK-2010</article>
+      <unit>шт</unit>
+      <qtyAccount>74</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001630</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>10</line>
+      <code>000165</code>
+      <name>Уголок ПП 25 мм 90°</name>
+      <article>PP-2590</article>
+      <unit>шт</unit>
+      <qtyAccount>559</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001647</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>11</line>
+      <code>000169</code>
+      <name>Уровень строительный 60 см</name>
+      <article>UR-0060</article>
+      <unit>шт</unit>
+      <qtyAccount>39</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001654</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>12</line>
+      <code>000173</code>
+      <name>Анкер клиновой 8×80 мм</name>
+      <article>AN-0808</article>
+      <unit>шт</unit>
+      <qtyAccount>423</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001661</barcode>
+        <barcode>4600000001678</barcode>
+        <barcode>4600000001685</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>13</line>
+      <code>000177</code>
+      <name>Кабель ВВГнг 3×1,5 (бухта 100 м)</name>
+      <article>KV-3150</article>
+      <unit>шт</unit>
+      <qtyAccount>12</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001692</barcode>
+        <barcode>4600000001708</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>14</line>
+      <code>000181</code>
+      <name>Кран шаровой 1/2 дюйма</name>
+      <article>KR-1220</article>
+      <unit>шт</unit>
+      <qtyAccount>141</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001715</barcode>
+        <barcode>4600000001722</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

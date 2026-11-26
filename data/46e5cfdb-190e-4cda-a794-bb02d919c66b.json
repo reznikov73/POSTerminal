@@ -1,0 +1,266 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "46e5cfdb-190e-4cda-a794-bb02d919c66b",
+  "number": "ИНВ-000131",
+  "date": "2026-11-19",
+  "title": "Пересчёт остатков на складе",
+  "warehouse": {
+    "code": "СК-03",
+    "name": "Склад стройматериалов"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000131",
+      "name": "Муфта ПП 25 мм",
+      "article": "PP-25M",
+      "unit": "шт",
+      "qtyAccount": 234,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001951"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000135",
+      "name": "Бита PH2 50 мм (уп. 10 шт)",
+      "article": "BT-PH2",
+      "unit": "шт",
+      "qtyAccount": 232,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001968"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000139",
+      "name": "Кабель-канал 20×10 мм, 2 м",
+      "article": "KK-2010",
+      "unit": "шт",
+      "qtyAccount": 116,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001975",
+        "4600000001982"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000143",
+      "name": "Кран шаровой 1/2 дюйма",
+      "article": "KR-1220",
+      "unit": "шт",
+      "qtyAccount": 79,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001999",
+        "4600000002002",
+        "4600000002019"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000147",
+      "name": "Валик меховой 250 мм",
+      "article": "VL-0250",
+      "unit": "шт",
+      "qtyAccount": 129,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002026"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000151",
+      "name": "Растворитель 646, 1 л",
+      "article": "RS-0646",
+      "unit": "шт",
+      "qtyAccount": 70,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002033"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000155",
+      "name": "Гвоздь строительный 4,3×50 мм",
+      "article": "GV-4350",
+      "unit": "шт",
+      "qtyAccount": 1094,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002040",
+        "4600000002057"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000159",
+      "name": "Прожектор LED 50 Вт",
+      "article": "PJ-0050",
+      "unit": "шт",
+      "qtyAccount": 63,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002064"
+      ]
+    },
+    {
+      "line": 9,
+      "code": "000163",
+      "name": "Стяжка нейлоновая 200 мм (уп. 100)",
+      "article": "ST-0200",
+      "unit": "шт",
+      "qtyAccount": 243,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002071"
+      ]
+    },
+    {
+      "line": 10,
+      "code": "000167",
+      "name": "Перчатки х/б с ПВХ (пара)",
+      "article": "PR-0001",
+      "unit": "шт",
+      "qtyAccount": 629,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002088"
+      ]
+    },
+    {
+      "line": 11,
+      "code": "000171",
+      "name": "Выключатель одноклавишный",
+      "article": "VK-0001",
+      "unit": "шт",
+      "qtyAccount": 103,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002095",
+        "4600000002101"
+      ]
+    },
+    {
+      "line": 12,
+      "code": "000175",
+      "name": "Смеситель для мойки",
+      "article": "MX-0012",
+      "unit": "шт",
+      "qtyAccount": 21,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002118"
+      ]
+    },
+    {
+      "line": 13,
+      "code": "000179",
+      "name": "Болт М10×60",
+      "article": "BT-1060",
+      "unit": "шт",
+      "qtyAccount": 394,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002125"
+      ]
+    },
+    {
+      "line": 14,
+      "code": "000183",
+      "name": "Автомат защиты C16",
+      "article": "AV-C16",
+      "unit": "шт",
+      "qtyAccount": 122,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002132",
+        "4600000002149"
+      ]
+    },
+    {
+      "line": 15,
+      "code": "000187",
+      "name": "Кисть флейцевая 50 мм",
+      "article": "KS-0050",
+      "unit": "шт",
+      "qtyAccount": 160,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002156"
+      ]
+    },
+    {
+      "line": 16,
+      "code": "000191",
+      "name": "Краска водоэмульсионная 15 л",
+      "article": "KR-1515",
+      "unit": "шт",
+      "qtyAccount": 14,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002163"
+      ]
+    },
+    {
+      "line": 17,
+      "code": "000195",
+      "name": "Труба ПП 25×3,5 мм, 2 м",
+      "article": "PP-2520",
+      "unit": "шт",
+      "qtyAccount": 119,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002170",
+        "4600000002187"
+      ]
+    },
+    {
+      "line": 18,
+      "code": "000199",
+      "name": "Щиток распределительный 12 модулей",
+      "article": "SCH-12",
+      "unit": "шт",
+      "qtyAccount": 13,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002194",
+        "4600000002200"
+      ]
+    },
+    {
+      "line": 19,
+      "code": "000203",
+      "name": "Кабель ВВГнг 3×1,5 (бухта 100 м)",
+      "article": "KV-3150",
+      "unit": "шт",
+      "qtyAccount": 20,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002217"
+      ]
+    },
+    {
+      "line": 20,
+      "code": "000207",
+      "name": "Пакля сантехническая 100 г",
+      "article": "PK-0100",
+      "unit": "г",
+      "qtyAccount": 5897,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002224"
+      ]
+    }
+  ]
+}

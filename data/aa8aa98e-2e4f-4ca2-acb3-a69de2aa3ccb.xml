@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="aa8aa98e-2e4f-4ca2-acb3-a69de2aa3ccb">
+  <number>ИНВ-000130</number>
+  <date>2026-11-20</date>
+  <title>Инвентаризация остатков</title>
+  <warehouse code="СК-02">Склад инструмента</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000130</code>
+      <name>Щиток распределительный 12 модулей</name>
+      <article>SCH-12</article>
+      <unit>шт</unit>
+      <qtyAccount>37</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001739</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000134</code>
+      <name>Перчатки х/б с ПВХ (пара)</name>
+      <article>PR-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>413</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001746</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000138</code>
+      <name>Диск шлифовальный 125 мм, Р80</name>
+      <article>DS-0125</article>
+      <unit>шт</unit>
+      <qtyAccount>235</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001753</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000142</code>
+      <name>Мешки для мусора 120 л (уп. 10)</name>
+      <article>MS-0120</article>
+      <unit>шт</unit>
+      <qtyAccount>205</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001760</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000146</code>
+      <name>Шпаклёвка финишная 25 кг</name>
+      <article>SP-2500</article>
+      <unit>шт</unit>
+      <qtyAccount>44</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001777</barcode>
+        <barcode>4600000001784</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>6</line>
+      <code>000150</code>
+      <name>Кран шаровой 1/2 дюйма</name>
+      <article>KR-1220</article>
+      <unit>шт</unit>
+      <qtyAccount>139</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001791</barcode>
+        <barcode>4600000001807</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>7</line>
+      <code>000154</code>
+      <name>Дюбель-гвоздь 6×40 мм</name>
+      <article>DG-0640</article>
+      <unit>шт</unit>
+      <qtyAccount>2284</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001814</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>8</line>
+      <code>000158</code>
+      <name>Гвоздь строительный 3,0×70 мм</name>
+      <article>GV-3070</article>
+      <unit>шт</unit>
+      <qtyAccount>1273</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001821</barcode>
+        <barcode>4600000001838</barcode>
+        <barcode>4600000001845</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>9</line>
+      <code>000162</code>
+      <name>Гайка М8 оцинкованная</name>
+      <article>NT-M8</article>
+      <unit>шт</unit>
+      <qtyAccount>3203</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001852</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>10</line>
+      <code>000166</code>
+      <name>Сверло по металлу 6 мм</name>
+      <article>SV-0006</article>
+      <unit>шт</unit>
+      <qtyAccount>396</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001869</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>11</line>
+      <code>000170</code>
+      <name>Рулетка 5 м</name>
+      <article>RL-0005</article>
+      <unit>шт</unit>
+      <qtyAccount>64</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001876</barcode>
+        <barcode>4600000001883</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>12</line>
+      <code>000174</code>
+      <name>Болт М10×60</name>
+      <article>BT-1060</article>
+      <unit>шт</unit>
+      <qtyAccount>720</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001890</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>13</line>
+      <code>000178</code>
+      <name>Кабель-канал 20×10 мм, 2 м</name>
+      <article>KK-2010</article>
+      <unit>шт</unit>
+      <qtyAccount>60</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001906</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>14</line>
+      <code>000182</code>
+      <name>Грунтовка глубокого проникновения 10 л</name>
+      <article>GR-2500</article>
+      <unit>шт</unit>
+      <qtyAccount>60</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001913</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>15</line>
+      <code>000186</code>
+      <name>Шуруп универсальный 4×40 мм (весовой)</name>
+      <article>SH-4040</article>
+      <unit>г</unit>
+      <qtyAccount>13525</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001920</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>16</line>
+      <code>000190</code>
+      <name>Муфта ПП 25 мм</name>
+      <article>PP-25M</article>
+      <unit>шт</unit>
+      <qtyAccount>436</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001937</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>17</line>
+      <code>000194</code>
+      <name>Плитка керамическая «Белая» 200×200 мм</name>
+      <article>PL-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>76</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001944</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

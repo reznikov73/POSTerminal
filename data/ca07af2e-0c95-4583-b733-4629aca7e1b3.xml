@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="ca07af2e-0c95-4583-b733-4629aca7e1b3">
+  <number>ИНВ-000126</number>
+  <date>2026-11-24</date>
+  <title>Инвентаризация остатков</title>
+  <warehouse code="СК-03">Склад стройматериалов</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000126</code>
+      <name>Бита PH2 50 мм (уп. 10 шт)</name>
+      <article>BT-PH2</article>
+      <unit>шт</unit>
+      <qtyAccount>246</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001104</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000130</code>
+      <name>Кабель-канал 20×10 мм, 2 м</name>
+      <article>KK-2010</article>
+      <unit>шт</unit>
+      <qtyAccount>125</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001111</barcode>
+        <barcode>4600000001128</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000134</code>
+      <name>Болт М10×60</name>
+      <article>BT-1060</article>
+      <unit>шт</unit>
+      <qtyAccount>958</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001135</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000138</code>
+      <name>Растворитель 646, 1 л</name>
+      <article>RS-0646</article>
+      <unit>шт</unit>
+      <qtyAccount>74</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001142</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000142</code>
+      <name>Уровень строительный 60 см</name>
+      <article>UR-0060</article>
+      <unit>шт</unit>
+      <qtyAccount>43</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001159</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>6</line>
+      <code>000146</code>
+      <name>Уголок ПП 25 мм 90°</name>
+      <article>PP-2590</article>
+      <unit>шт</unit>
+      <qtyAccount>572</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001166</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

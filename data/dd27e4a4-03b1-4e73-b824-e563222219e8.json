@@ -1,0 +1,122 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "dd27e4a4-03b1-4e73-b824-e563222219e8",
+  "number": "ИНВ-000127",
+  "date": "2026-11-23",
+  "title": "Пересчёт остатков на складе",
+  "warehouse": {
+    "code": "ТЗ-01",
+    "name": "Торговый зал"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000127",
+      "name": "Щиток распределительный 12 модулей",
+      "article": "SCH-12",
+      "unit": "шт",
+      "qtyAccount": 32,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001173",
+        "4600000001180"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000131",
+      "name": "Лента ФУМ 12 мм",
+      "article": "FM-0012",
+      "unit": "шт",
+      "qtyAccount": 317,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001197"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000135",
+      "name": "Лампа светодиодная E27 10 Вт",
+      "article": "LM-0007",
+      "unit": "шт",
+      "qtyAccount": 419,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001203",
+        "4600000001210"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000139",
+      "name": "Кельма штукатурная 250 мм",
+      "article": "KL-0250",
+      "unit": "шт",
+      "qtyAccount": 54,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001227",
+        "4600000001234"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000143",
+      "name": "Анкер клиновой 8×80 мм",
+      "article": "AN-0808",
+      "unit": "шт",
+      "qtyAccount": 457,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001241",
+        "4600000001258",
+        "4600000001265"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000147",
+      "name": "Кисть флейцевая 50 мм",
+      "article": "KS-0050",
+      "unit": "шт",
+      "qtyAccount": 146,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001272"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000151",
+      "name": "Болт М10×60",
+      "article": "BT-1060",
+      "unit": "шт",
+      "qtyAccount": 1019,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001289",
+        "4600000001296"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000155",
+      "name": "Розетка накладная 16 А",
+      "article": "RS-0016",
+      "unit": "шт",
+      "qtyAccount": 188,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001302",
+        "4600000001319",
+        "4600000001326"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "22469f3d-a010-419e-abe4-2106710c1115",
+  "number": "ИНВ-000125",
+  "date": "2026-11-25",
+  "title": "Инвентаризация ТМЦ",
+  "warehouse": {
+    "code": "СК-02",
+    "name": "Склад инструмента"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000125",
+      "name": "Валик меховой 250 мм",
+      "article": "VL-0250",
+      "unit": "шт",
+      "qtyAccount": 65,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001043"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000129",
+      "name": "Лента ФУМ 12 мм",
+      "article": "FM-0012",
+      "unit": "шт",
+      "qtyAccount": 423,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001050"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000133",
+      "name": "Труба ПП 25×3,5 мм, 2 м",
+      "article": "PP-2520",
+      "unit": "шт",
+      "qtyAccount": 93,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001067",
+        "4600000001074"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000137",
+      "name": "Гайка М8 оцинкованная",
+      "article": "NT-M8",
+      "unit": "шт",
+      "qtyAccount": 3901,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001081"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000141",
+      "name": "Гвоздь строительный 4,3×50 мм",
+      "article": "GV-4350",
+      "unit": "шт",
+      "qtyAccount": 1362,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001098"
+      ]
+    }
+  ]
+}

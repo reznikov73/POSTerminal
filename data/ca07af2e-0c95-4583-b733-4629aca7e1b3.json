@@ -1,0 +1,91 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "ca07af2e-0c95-4583-b733-4629aca7e1b3",
+  "number": "ИНВ-000126",
+  "date": "2026-11-24",
+  "title": "Инвентаризация остатков",
+  "warehouse": {
+    "code": "СК-03",
+    "name": "Склад стройматериалов"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000126",
+      "name": "Бита PH2 50 мм (уп. 10 шт)",
+      "article": "BT-PH2",
+      "unit": "шт",
+      "qtyAccount": 246,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001104"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000130",
+      "name": "Кабель-канал 20×10 мм, 2 м",
+      "article": "KK-2010",
+      "unit": "шт",
+      "qtyAccount": 125,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001111",
+        "4600000001128"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000134",
+      "name": "Болт М10×60",
+      "article": "BT-1060",
+      "unit": "шт",
+      "qtyAccount": 958,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001135"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000138",
+      "name": "Растворитель 646, 1 л",
+      "article": "RS-0646",
+      "unit": "шт",
+      "qtyAccount": 74,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001142"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000142",
+      "name": "Уровень строительный 60 см",
+      "article": "UR-0060",
+      "unit": "шт",
+      "qtyAccount": 43,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001159"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000146",
+      "name": "Уголок ПП 25 мм 90°",
+      "article": "PP-2590",
+      "unit": "шт",
+      "qtyAccount": 572,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001166"
+      ]
+    }
+  ]
+}

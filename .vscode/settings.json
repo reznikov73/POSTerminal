@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": ["app/src/main/java"],
+    "java.project.referencedLibraries": [
+        "C:/Users/Administrator/AppData/Local/Android/Sdk/platforms/android-34/android.jar"
+    ],
+    "java.import.exclusions": [
+        "**/node_modules/**",
+        "**/build/**",
+        "**/out/**",
+        "**/.zwork/**"
+    ],
+    "java.compile.nullAnalysis.mode": "disabled"
+}

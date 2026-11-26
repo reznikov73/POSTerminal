@@ -1,0 +1,55 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "565b5cf6-af67-483e-a5c8-049add3178c4",
+  "number": "ИНВ-000124",
+  "date": "2026-11-26",
+  "title": "Инвентаризация товаров на складе",
+  "warehouse": {
+    "code": "СК-01",
+    "name": "Основной склад"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000124",
+      "name": "Рулетка 5 м",
+      "article": "RL-0005",
+      "unit": "шт",
+      "qtyAccount": 83,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001005"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000128",
+      "name": "Кабель ВВГнг 3×1,5 (бухта 100 м)",
+      "article": "KV-3150",
+      "unit": "шт",
+      "qtyAccount": 8,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001012",
+        "4600000001029"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000132",
+      "name": "Прожектор LED 50 Вт",
+      "article": "PJ-0050",
+      "unit": "шт",
+      "qtyAccount": 34,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001036"
+      ]
+    }
+  ]
+}

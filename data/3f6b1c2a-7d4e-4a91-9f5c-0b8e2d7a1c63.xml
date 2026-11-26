@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="3f6b1c2a-7d4e-4a91-9f5c-0b8e2d7a1c63">
+  <number>ИНВ-000123</number>
+  <date>2026-11-26</date>
+  <title>Инвентаризация товаров на складе</title>
+  <warehouse code="СК-01">Основной склад</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000123</code>
+      <name>Гвоздь строительный 3,0×70 мм</name>
+      <article>GV-3070</article>
+      <unit>шт</unit>
+      <qtyAccount>1200</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000015</barcode>
+        <barcode>4600000000022</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000124</code>
+      <name>Гвоздь строительный 4,3×50 мм</name>
+      <article>GV-4350</article>
+      <unit>шт</unit>
+      <qtyAccount>800</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000039</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000201</code>
+      <name>Шуруп универсальный 4×40 мм (весовой)</name>
+      <article>SH-4040</article>
+      <unit>г</unit>
+      <qtyAccount>15000</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000046</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000315</code>
+      <name>Анкер клиновой 8×80 мм</name>
+      <article>AN-0808</article>
+      <unit>шт</unit>
+      <qtyAccount>240</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000053</barcode>
+        <barcode>4600000000060</barcode>
+        <barcode>4600000000077</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000402</code>
+      <name>Плитка керамическая «Белая» 200×200 мм</name>
+      <article>PL-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>96</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000084</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>6</line>
+      <code>000510</code>
+      <name>Круг отрезной 125×1,2 мм</name>
+      <article>KR-0012</article>
+      <unit>шт</unit>
+      <qtyAccount>150</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000091</barcode>
+        <barcode>4600000000107</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>7</line>
+      <code>000611</code>
+      <name>Грунтовка глубокого проникновения 10 л</name>
+      <article>GR-2500</article>
+      <unit>шт</unit>
+      <qtyAccount>42</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000114</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>8</line>
+      <code>000702</code>
+      <name>Лампа светодиодная E27 10 Вт</name>
+      <article>LM-0007</article>
+      <unit>шт</unit>
+      <qtyAccount>300</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000000121</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

@@ -1,0 +1,315 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "4949e2e3-7425-4fde-bbac-0551c5b9dc3b",
+  "number": "ИНВ-000132",
+  "date": "2026-11-18",
+  "title": "Инвентаризация товаров на складе",
+  "warehouse": {
+    "code": "ТЗ-01",
+    "name": "Торговый зал"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000132",
+      "name": "Краска водоэмульсионная 15 л",
+      "article": "KR-1515",
+      "unit": "шт",
+      "qtyAccount": 42,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002231"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000136",
+      "name": "Диск шлифовальный 125 мм, Р80",
+      "article": "DS-0125",
+      "unit": "шт",
+      "qtyAccount": 198,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002248"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000140",
+      "name": "Розетка накладная 16 А",
+      "article": "RS-0016",
+      "unit": "шт",
+      "qtyAccount": 141,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002255",
+        "4600000002262"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000144",
+      "name": "Грунтовка глубокого проникновения 10 л",
+      "article": "GR-2500",
+      "unit": "шт",
+      "qtyAccount": 75,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002279"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000148",
+      "name": "Кельма штукатурная 250 мм",
+      "article": "KL-0250",
+      "unit": "шт",
+      "qtyAccount": 37,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002286"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000152",
+      "name": "Перчатки х/б с ПВХ (пара)",
+      "article": "PR-0001",
+      "unit": "шт",
+      "qtyAccount": 785,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002293"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000156",
+      "name": "Эмаль ПФ-115 белая 1,9 кг",
+      "article": "PF-115W",
+      "unit": "шт",
+      "qtyAccount": 87,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002309",
+        "4600000002316"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000160",
+      "name": "Валик меховой 250 мм",
+      "article": "VL-0250",
+      "unit": "шт",
+      "qtyAccount": 50,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002323",
+        "4600000002330"
+      ]
+    },
+    {
+      "line": 9,
+      "code": "000164",
+      "name": "Плитка керамическая «Белая» 200×200 мм",
+      "article": "PL-0001",
+      "unit": "шт",
+      "qtyAccount": 96,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002347"
+      ]
+    },
+    {
+      "line": 10,
+      "code": "000168",
+      "name": "Стяжка нейлоновая 200 мм (уп. 100)",
+      "article": "ST-0200",
+      "unit": "шт",
+      "qtyAccount": 267,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002354"
+      ]
+    },
+    {
+      "line": 11,
+      "code": "000172",
+      "name": "Саморез по дереву 3,5×35 мм",
+      "article": "SR-3535",
+      "unit": "шт",
+      "qtyAccount": 4263,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002361",
+        "4600000002378"
+      ]
+    },
+    {
+      "line": 12,
+      "code": "000176",
+      "name": "Шпаклёвка финишная 25 кг",
+      "article": "SP-2500",
+      "unit": "шт",
+      "qtyAccount": 56,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002385"
+      ]
+    },
+    {
+      "line": 13,
+      "code": "000180",
+      "name": "Кран шаровой 1/2 дюйма",
+      "article": "KR-1220",
+      "unit": "шт",
+      "qtyAccount": 82,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002392",
+        "4600000002408",
+        "4600000002415"
+      ]
+    },
+    {
+      "line": 14,
+      "code": "000184",
+      "name": "Шайба М8",
+      "article": "WS-M8",
+      "unit": "шт",
+      "qtyAccount": 3489,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002422"
+      ]
+    },
+    {
+      "line": 15,
+      "code": "000188",
+      "name": "Уголок ПП 25 мм 90°",
+      "article": "PP-2590",
+      "unit": "шт",
+      "qtyAccount": 621,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002439"
+      ]
+    },
+    {
+      "line": 16,
+      "code": "000192",
+      "name": "Кабель-канал 20×10 мм, 2 м",
+      "article": "KK-2010",
+      "unit": "шт",
+      "qtyAccount": 101,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002446"
+      ]
+    },
+    {
+      "line": 17,
+      "code": "000196",
+      "name": "Бита PH2 50 мм (уп. 10 шт)",
+      "article": "BT-PH2",
+      "unit": "шт",
+      "qtyAccount": 241,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002453"
+      ]
+    },
+    {
+      "line": 18,
+      "code": "000200",
+      "name": "Круг отрезной 125×1,2 мм",
+      "article": "KR-0012",
+      "unit": "шт",
+      "qtyAccount": 86,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002460",
+        "4600000002477",
+        "4600000002484"
+      ]
+    },
+    {
+      "line": 19,
+      "code": "000204",
+      "name": "Растворитель 646, 1 л",
+      "article": "RS-0646",
+      "unit": "шт",
+      "qtyAccount": 43,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002491",
+        "4600000002507"
+      ]
+    },
+    {
+      "line": 20,
+      "code": "000208",
+      "name": "Труба ПП 25×3,5 мм, 2 м",
+      "article": "PP-2520",
+      "unit": "шт",
+      "qtyAccount": 229,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002514"
+      ]
+    },
+    {
+      "line": 21,
+      "code": "000212",
+      "name": "Гайка М8 оцинкованная",
+      "article": "NT-M8",
+      "unit": "шт",
+      "qtyAccount": 3160,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002521"
+      ]
+    },
+    {
+      "line": 22,
+      "code": "000216",
+      "name": "Дюбель-гвоздь 6×40 мм",
+      "article": "DG-0640",
+      "unit": "шт",
+      "qtyAccount": 1944,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002538"
+      ]
+    },
+    {
+      "line": 23,
+      "code": "000220",
+      "name": "Рулетка 5 м",
+      "article": "RL-0005",
+      "unit": "шт",
+      "qtyAccount": 82,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002545"
+      ]
+    },
+    {
+      "line": 24,
+      "code": "000224",
+      "name": "Прожектор LED 50 Вт",
+      "article": "PJ-0050",
+      "unit": "шт",
+      "qtyAccount": 65,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002552"
+      ]
+    }
+  ]
+}

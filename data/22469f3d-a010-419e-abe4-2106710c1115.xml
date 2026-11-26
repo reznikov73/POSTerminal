@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="22469f3d-a010-419e-abe4-2106710c1115">
+  <number>ИНВ-000125</number>
+  <date>2026-11-25</date>
+  <title>Инвентаризация ТМЦ</title>
+  <warehouse code="СК-02">Склад инструмента</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000125</code>
+      <name>Валик меховой 250 мм</name>
+      <article>VL-0250</article>
+      <unit>шт</unit>
+      <qtyAccount>65</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001043</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000129</code>
+      <name>Лента ФУМ 12 мм</name>
+      <article>FM-0012</article>
+      <unit>шт</unit>
+      <qtyAccount>423</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001050</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000133</code>
+      <name>Труба ПП 25×3,5 мм, 2 м</name>
+      <article>PP-2520</article>
+      <unit>шт</unit>
+      <qtyAccount>93</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001067</barcode>
+        <barcode>4600000001074</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000137</code>
+      <name>Гайка М8 оцинкованная</name>
+      <article>NT-M8</article>
+      <unit>шт</unit>
+      <qtyAccount>3901</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001081</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000141</code>
+      <name>Гвоздь строительный 4,3×50 мм</name>
+      <article>GV-4350</article>
+      <unit>шт</unit>
+      <qtyAccount>1362</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001098</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

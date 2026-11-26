@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="0fc8815f-b6a7-4481-8b9e-95a18da39088">
+  <number>ИНВ-000128</number>
+  <date>2026-11-22</date>
+  <title>Инвентаризация товаров на складе</title>
+  <warehouse code="СК-05">Склад сантехники</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000128</code>
+      <name>Смеситель для мойки</name>
+      <article>MX-0012</article>
+      <unit>шт</unit>
+      <qtyAccount>11</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001333</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000132</code>
+      <name>Пакля сантехническая 100 г</name>
+      <article>PK-0100</article>
+      <unit>г</unit>
+      <qtyAccount>5198</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001340</barcode>
+        <barcode>4600000001357</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000136</code>
+      <name>Мешки для мусора 120 л (уп. 10)</name>
+      <article>MS-0120</article>
+      <unit>шт</unit>
+      <qtyAccount>332</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001364</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000140</code>
+      <name>Гайка М8 оцинкованная</name>
+      <article>NT-M8</article>
+      <unit>шт</unit>
+      <qtyAccount>3872</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001371</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000144</code>
+      <name>Растворитель 646, 1 л</name>
+      <article>RS-0646</article>
+      <unit>шт</unit>
+      <qtyAccount>58</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001388</barcode>
+        <barcode>4600000001395</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>6</line>
+      <code>000148</code>
+      <name>Лампа светодиодная E27 10 Вт</name>
+      <article>LM-0007</article>
+      <unit>шт</unit>
+      <qtyAccount>191</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001401</barcode>
+        <barcode>4600000001418</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>7</line>
+      <code>000152</code>
+      <name>Выключатель одноклавишный</name>
+      <article>VK-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>254</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001425</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>8</line>
+      <code>000156</code>
+      <name>Гвоздь строительный 4,3×50 мм</name>
+      <article>GV-4350</article>
+      <unit>шт</unit>
+      <qtyAccount>768</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001432</barcode>
+        <barcode>4600000001449</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>9</line>
+      <code>000160</code>
+      <name>Анкер клиновой 8×80 мм</name>
+      <article>AN-0808</article>
+      <unit>шт</unit>
+      <qtyAccount>142</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001456</barcode>
+        <barcode>4600000001463</barcode>
+        <barcode>4600000001470</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>10</line>
+      <code>000164</code>
+      <name>Автомат защиты C16</name>
+      <article>AV-C16</article>
+      <unit>шт</unit>
+      <qtyAccount>99</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001487</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>11</line>
+      <code>000168</code>
+      <name>Перчатки х/б с ПВХ (пара)</name>
+      <article>PR-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>534</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001494</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

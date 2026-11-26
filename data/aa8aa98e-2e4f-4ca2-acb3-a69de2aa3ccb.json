@@ -1,0 +1,227 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "aa8aa98e-2e4f-4ca2-acb3-a69de2aa3ccb",
+  "number": "ИНВ-000130",
+  "date": "2026-11-20",
+  "title": "Инвентаризация остатков",
+  "warehouse": {
+    "code": "СК-02",
+    "name": "Склад инструмента"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000130",
+      "name": "Щиток распределительный 12 модулей",
+      "article": "SCH-12",
+      "unit": "шт",
+      "qtyAccount": 37,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001739"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000134",
+      "name": "Перчатки х/б с ПВХ (пара)",
+      "article": "PR-0001",
+      "unit": "шт",
+      "qtyAccount": 413,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001746"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000138",
+      "name": "Диск шлифовальный 125 мм, Р80",
+      "article": "DS-0125",
+      "unit": "шт",
+      "qtyAccount": 235,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001753"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000142",
+      "name": "Мешки для мусора 120 л (уп. 10)",
+      "article": "MS-0120",
+      "unit": "шт",
+      "qtyAccount": 205,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001760"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000146",
+      "name": "Шпаклёвка финишная 25 кг",
+      "article": "SP-2500",
+      "unit": "шт",
+      "qtyAccount": 44,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001777",
+        "4600000001784"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000150",
+      "name": "Кран шаровой 1/2 дюйма",
+      "article": "KR-1220",
+      "unit": "шт",
+      "qtyAccount": 139,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001791",
+        "4600000001807"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000154",
+      "name": "Дюбель-гвоздь 6×40 мм",
+      "article": "DG-0640",
+      "unit": "шт",
+      "qtyAccount": 2284,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001814"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000158",
+      "name": "Гвоздь строительный 3,0×70 мм",
+      "article": "GV-3070",
+      "unit": "шт",
+      "qtyAccount": 1273,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001821",
+        "4600000001838",
+        "4600000001845"
+      ]
+    },
+    {
+      "line": 9,
+      "code": "000162",
+      "name": "Гайка М8 оцинкованная",
+      "article": "NT-M8",
+      "unit": "шт",
+      "qtyAccount": 3203,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001852"
+      ]
+    },
+    {
+      "line": 10,
+      "code": "000166",
+      "name": "Сверло по металлу 6 мм",
+      "article": "SV-0006",
+      "unit": "шт",
+      "qtyAccount": 396,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001869"
+      ]
+    },
+    {
+      "line": 11,
+      "code": "000170",
+      "name": "Рулетка 5 м",
+      "article": "RL-0005",
+      "unit": "шт",
+      "qtyAccount": 64,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001876",
+        "4600000001883"
+      ]
+    },
+    {
+      "line": 12,
+      "code": "000174",
+      "name": "Болт М10×60",
+      "article": "BT-1060",
+      "unit": "шт",
+      "qtyAccount": 720,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001890"
+      ]
+    },
+    {
+      "line": 13,
+      "code": "000178",
+      "name": "Кабель-канал 20×10 мм, 2 м",
+      "article": "KK-2010",
+      "unit": "шт",
+      "qtyAccount": 60,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001906"
+      ]
+    },
+    {
+      "line": 14,
+      "code": "000182",
+      "name": "Грунтовка глубокого проникновения 10 л",
+      "article": "GR-2500",
+      "unit": "шт",
+      "qtyAccount": 60,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001913"
+      ]
+    },
+    {
+      "line": 15,
+      "code": "000186",
+      "name": "Шуруп универсальный 4×40 мм (весовой)",
+      "article": "SH-4040",
+      "unit": "г",
+      "qtyAccount": 13525,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001920"
+      ]
+    },
+    {
+      "line": 16,
+      "code": "000190",
+      "name": "Муфта ПП 25 мм",
+      "article": "PP-25M",
+      "unit": "шт",
+      "qtyAccount": 436,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001937"
+      ]
+    },
+    {
+      "line": 17,
+      "code": "000194",
+      "name": "Плитка керамическая «Белая» 200×200 мм",
+      "article": "PL-0001",
+      "unit": "шт",
+      "qtyAccount": 76,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001944"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "0fc8815f-b6a7-4481-8b9e-95a18da39088",
+  "number": "ИНВ-000128",
+  "date": "2026-11-22",
+  "title": "Инвентаризация товаров на складе",
+  "warehouse": {
+    "code": "СК-05",
+    "name": "Склад сантехники"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000128",
+      "name": "Смеситель для мойки",
+      "article": "MX-0012",
+      "unit": "шт",
+      "qtyAccount": 11,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001333"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000132",
+      "name": "Пакля сантехническая 100 г",
+      "article": "PK-0100",
+      "unit": "г",
+      "qtyAccount": 5198,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001340",
+        "4600000001357"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000136",
+      "name": "Мешки для мусора 120 л (уп. 10)",
+      "article": "MS-0120",
+      "unit": "шт",
+      "qtyAccount": 332,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001364"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000140",
+      "name": "Гайка М8 оцинкованная",
+      "article": "NT-M8",
+      "unit": "шт",
+      "qtyAccount": 3872,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001371"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000144",
+      "name": "Растворитель 646, 1 л",
+      "article": "RS-0646",
+      "unit": "шт",
+      "qtyAccount": 58,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001388",
+        "4600000001395"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000148",
+      "name": "Лампа светодиодная E27 10 Вт",
+      "article": "LM-0007",
+      "unit": "шт",
+      "qtyAccount": 191,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001401",
+        "4600000001418"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000152",
+      "name": "Выключатель одноклавишный",
+      "article": "VK-0001",
+      "unit": "шт",
+      "qtyAccount": 254,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001425"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000156",
+      "name": "Гвоздь строительный 4,3×50 мм",
+      "article": "GV-4350",
+      "unit": "шт",
+      "qtyAccount": 768,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001432",
+        "4600000001449"
+      ]
+    },
+    {
+      "line": 9,
+      "code": "000160",
+      "name": "Анкер клиновой 8×80 мм",
+      "article": "AN-0808",
+      "unit": "шт",
+      "qtyAccount": 142,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001456",
+        "4600000001463",
+        "4600000001470"
+      ]
+    },
+    {
+      "line": 10,
+      "code": "000164",
+      "name": "Автомат защиты C16",
+      "article": "AV-C16",
+      "unit": "шт",
+      "qtyAccount": 99,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001487"
+      ]
+    },
+    {
+      "line": 11,
+      "code": "000168",
+      "name": "Перчатки х/б с ПВХ (пара)",
+      "article": "PR-0001",
+      "unit": "шт",
+      "qtyAccount": 534,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000001494"
+      ]
+    }
+  ]
+}

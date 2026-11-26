@@ -1,0 +1,394 @@
+{
+  "schema": "posterminal.inventory/1",
+  "id": "c2be97cd-0437-49dd-a04d-330039e91842",
+  "number": "ИНВ-000133",
+  "date": "2026-11-17",
+  "title": "Инвентаризация ТМЦ",
+  "warehouse": {
+    "code": "СК-05",
+    "name": "Склад сантехники"
+  },
+  "terminalId": null,
+  "workStarted": false,
+  "startedAt": null,
+  "collectionFinished": false,
+  "uploadedTo1C": false,
+  "items": [
+    {
+      "line": 1,
+      "code": "000133",
+      "name": "Круг отрезной 125×1,2 мм",
+      "article": "KR-0012",
+      "unit": "шт",
+      "qtyAccount": 198,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002569",
+        "4600000002576"
+      ]
+    },
+    {
+      "line": 2,
+      "code": "000137",
+      "name": "Грунтовка глубокого проникновения 10 л",
+      "article": "GR-2500",
+      "unit": "шт",
+      "qtyAccount": 70,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002583"
+      ]
+    },
+    {
+      "line": 3,
+      "code": "000141",
+      "name": "Мешки для мусора 120 л (уп. 10)",
+      "article": "MS-0120",
+      "unit": "шт",
+      "qtyAccount": 248,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002590",
+        "4600000002606"
+      ]
+    },
+    {
+      "line": 4,
+      "code": "000145",
+      "name": "Прожектор LED 50 Вт",
+      "article": "PJ-0050",
+      "unit": "шт",
+      "qtyAccount": 27,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002613"
+      ]
+    },
+    {
+      "line": 5,
+      "code": "000149",
+      "name": "Уголок ПП 25 мм 90°",
+      "article": "PP-2590",
+      "unit": "шт",
+      "qtyAccount": 267,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002620",
+        "4600000002637"
+      ]
+    },
+    {
+      "line": 6,
+      "code": "000153",
+      "name": "Стяжка нейлоновая 200 мм (уп. 100)",
+      "article": "ST-0200",
+      "unit": "шт",
+      "qtyAccount": 237,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002644",
+        "4600000002651"
+      ]
+    },
+    {
+      "line": 7,
+      "code": "000157",
+      "name": "Кран шаровой 1/2 дюйма",
+      "article": "KR-1220",
+      "unit": "шт",
+      "qtyAccount": 127,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002668",
+        "4600000002675"
+      ]
+    },
+    {
+      "line": 8,
+      "code": "000161",
+      "name": "Клей плиточный 25 кг",
+      "article": "KL-0025",
+      "unit": "шт",
+      "qtyAccount": 46,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002682"
+      ]
+    },
+    {
+      "line": 9,
+      "code": "000165",
+      "name": "Валик меховой 250 мм",
+      "article": "VL-0250",
+      "unit": "шт",
+      "qtyAccount": 158,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002699"
+      ]
+    },
+    {
+      "line": 10,
+      "code": "000169",
+      "name": "Щиток распределительный 12 модулей",
+      "article": "SCH-12",
+      "unit": "шт",
+      "qtyAccount": 49,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002705",
+        "4600000002712"
+      ]
+    },
+    {
+      "line": 11,
+      "code": "000173",
+      "name": "Гайка М8 оцинкованная",
+      "article": "NT-M8",
+      "unit": "шт",
+      "qtyAccount": 3162,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002729"
+      ]
+    },
+    {
+      "line": 12,
+      "code": "000177",
+      "name": "Автомат защиты C16",
+      "article": "AV-C16",
+      "unit": "шт",
+      "qtyAccount": 162,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002736"
+      ]
+    },
+    {
+      "line": 13,
+      "code": "000181",
+      "name": "Саморез по дереву 3,5×35 мм",
+      "article": "SR-3535",
+      "unit": "шт",
+      "qtyAccount": 9165,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002743",
+        "4600000002750"
+      ]
+    },
+    {
+      "line": 14,
+      "code": "000185",
+      "name": "Диск шлифовальный 125 мм, Р80",
+      "article": "DS-0125",
+      "unit": "шт",
+      "qtyAccount": 215,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002767"
+      ]
+    },
+    {
+      "line": 15,
+      "code": "000189",
+      "name": "Дюбель-гвоздь 6×40 мм",
+      "article": "DG-0640",
+      "unit": "шт",
+      "qtyAccount": 2672,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002774",
+        "4600000002781"
+      ]
+    },
+    {
+      "line": 16,
+      "code": "000193",
+      "name": "Лампа светодиодная E27 10 Вт",
+      "article": "LM-0007",
+      "unit": "шт",
+      "qtyAccount": 430,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002798",
+        "4600000002804",
+        "4600000002811"
+      ]
+    },
+    {
+      "line": 17,
+      "code": "000197",
+      "name": "Кабель-канал 20×10 мм, 2 м",
+      "article": "KK-2010",
+      "unit": "шт",
+      "qtyAccount": 83,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002828",
+        "4600000002835"
+      ]
+    },
+    {
+      "line": 18,
+      "code": "000201",
+      "name": "Труба ПП 25×3,5 мм, 2 м",
+      "article": "PP-2520",
+      "unit": "шт",
+      "qtyAccount": 129,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002842"
+      ]
+    },
+    {
+      "line": 19,
+      "code": "000205",
+      "name": "Выключатель одноклавишный",
+      "article": "VK-0001",
+      "unit": "шт",
+      "qtyAccount": 122,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002859"
+      ]
+    },
+    {
+      "line": 20,
+      "code": "000209",
+      "name": "Плитка керамическая «Белая» 200×200 мм",
+      "article": "PL-0001",
+      "unit": "шт",
+      "qtyAccount": 72,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002866",
+        "4600000002873"
+      ]
+    },
+    {
+      "line": 21,
+      "code": "000213",
+      "name": "Скотч упаковочный 48 мм×66 м",
+      "article": "SK-4866",
+      "unit": "шт",
+      "qtyAccount": 417,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002880"
+      ]
+    },
+    {
+      "line": 22,
+      "code": "000217",
+      "name": "Розетка накладная 16 А",
+      "article": "RS-0016",
+      "unit": "шт",
+      "qtyAccount": 243,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002897",
+        "4600000002903"
+      ]
+    },
+    {
+      "line": 23,
+      "code": "000221",
+      "name": "Лента ФУМ 12 мм",
+      "article": "FM-0012",
+      "unit": "шт",
+      "qtyAccount": 282,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002910"
+      ]
+    },
+    {
+      "line": 24,
+      "code": "000225",
+      "name": "Шпаклёвка финишная 25 кг",
+      "article": "SP-2500",
+      "unit": "шт",
+      "qtyAccount": 32,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002927"
+      ]
+    },
+    {
+      "line": 25,
+      "code": "000229",
+      "name": "Гвоздь строительный 3,0×70 мм",
+      "article": "GV-3070",
+      "unit": "шт",
+      "qtyAccount": 2018,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002934",
+        "4600000002941"
+      ]
+    },
+    {
+      "line": 26,
+      "code": "000233",
+      "name": "Краска водоэмульсионная 15 л",
+      "article": "KR-1515",
+      "unit": "шт",
+      "qtyAccount": 25,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002958"
+      ]
+    },
+    {
+      "line": 27,
+      "code": "000237",
+      "name": "Смеситель для мойки",
+      "article": "MX-0012",
+      "unit": "шт",
+      "qtyAccount": 14,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002965"
+      ]
+    },
+    {
+      "line": 28,
+      "code": "000241",
+      "name": "Муфта ПП 25 мм",
+      "article": "PP-25M",
+      "unit": "шт",
+      "qtyAccount": 307,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002972"
+      ]
+    },
+    {
+      "line": 29,
+      "code": "000245",
+      "name": "Анкер клиновой 8×80 мм",
+      "article": "AN-0808",
+      "unit": "шт",
+      "qtyAccount": 395,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000002989",
+        "4600000002996",
+        "4600000003009"
+      ]
+    },
+    {
+      "line": 30,
+      "code": "000249",
+      "name": "Рулетка 5 м",
+      "article": "RL-0005",
+      "unit": "шт",
+      "qtyAccount": 36,
+      "qtyFact": null,
+      "barcodes": [
+        "4600000003016"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="565b5cf6-af67-483e-a5c8-049add3178c4">
+  <number>ИНВ-000124</number>
+  <date>2026-11-26</date>
+  <title>Инвентаризация товаров на складе</title>
+  <warehouse code="СК-01">Основной склад</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000124</code>
+      <name>Рулетка 5 м</name>
+      <article>RL-0005</article>
+      <unit>шт</unit>
+      <qtyAccount>83</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001005</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000128</code>
+      <name>Кабель ВВГнг 3×1,5 (бухта 100 м)</name>
+      <article>KV-3150</article>
+      <unit>шт</unit>
+      <qtyAccount>8</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001012</barcode>
+        <barcode>4600000001029</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000132</code>
+      <name>Прожектор LED 50 Вт</name>
+      <article>PJ-0050</article>
+      <unit>шт</unit>
+      <qtyAccount>34</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001036</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>

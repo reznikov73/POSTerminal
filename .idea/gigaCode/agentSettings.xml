@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GigaCodeAgentSettings">
+    <option name="autoApprovedCommands">
+      <list>
+        <Execute>
+          <option name="pattern" value="keytool -printcert -file &quot;E:/Work/VSC/POSTerminal/debug.keystore&quot; 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="keytool -printcert -file &quot;E:/Work/VSC/POSTerminal/debug.keystore&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;(Get-Item 'E:/Work/VSC/POSTerminal/debug.keystore').Length&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;(Get-ChildItem 'E:/Work/VSC/POSTerminal/out' -Recurse -File | ForEach-Object { $_.FullName + ' ' + $_.Length }) 2&gt;&amp;1&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;(Get-ChildItem 'E:/Work/VSC/POSTerminal/build' -Recurse -File -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName + ' ' + $_.Length }) 2&gt;&amp;1&quot;" />
+        </Execute>
+      </list>
+    </option>
+  </component>
+</project>

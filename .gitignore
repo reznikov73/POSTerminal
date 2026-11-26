@@ -1,0 +1,26 @@
+# Сборка и артефакты
+build/
+out/
+*.apk
+*.apk.idsig
+
+# Тулчейн: компилятор Kotlin скачивается отдельно (tools/kotlinc), в git не хранится
+tools/kotlinc/
+tools/*.zip
+
+# Бэкапы правок конфигурации IDE
+*.bak
+
+# Отладочный ключ подписи — генерируется build.ps1 при первом запуске
+debug.keystore
+
+# Служебные каталоги среды
+.zwork/
+.gigaide/
+.gigacode/
+.idea/workspace.xml
+.idea/shelf/
+
+# ОС и редакторы
+Thumbs.db
+.DS_Store

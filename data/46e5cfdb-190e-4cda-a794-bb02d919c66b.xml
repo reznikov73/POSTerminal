@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory xmlns="urn:posterminal:inventory:1" schema="posterminal.inventory/1" id="46e5cfdb-190e-4cda-a794-bb02d919c66b">
+  <number>ИНВ-000131</number>
+  <date>2026-11-19</date>
+  <title>Пересчёт остатков на складе</title>
+  <warehouse code="СК-03">Склад стройматериалов</warehouse>
+  <terminalId/>
+  <workStarted>false</workStarted>
+  <startedAt/>
+  <collectionFinished>false</collectionFinished>
+  <uploadedTo1C>false</uploadedTo1C>
+  <items>
+    <item>
+      <line>1</line>
+      <code>000131</code>
+      <name>Муфта ПП 25 мм</name>
+      <article>PP-25M</article>
+      <unit>шт</unit>
+      <qtyAccount>234</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001951</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>2</line>
+      <code>000135</code>
+      <name>Бита PH2 50 мм (уп. 10 шт)</name>
+      <article>BT-PH2</article>
+      <unit>шт</unit>
+      <qtyAccount>232</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001968</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>3</line>
+      <code>000139</code>
+      <name>Кабель-канал 20×10 мм, 2 м</name>
+      <article>KK-2010</article>
+      <unit>шт</unit>
+      <qtyAccount>116</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001975</barcode>
+        <barcode>4600000001982</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>4</line>
+      <code>000143</code>
+      <name>Кран шаровой 1/2 дюйма</name>
+      <article>KR-1220</article>
+      <unit>шт</unit>
+      <qtyAccount>79</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000001999</barcode>
+        <barcode>4600000002002</barcode>
+        <barcode>4600000002019</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>5</line>
+      <code>000147</code>
+      <name>Валик меховой 250 мм</name>
+      <article>VL-0250</article>
+      <unit>шт</unit>
+      <qtyAccount>129</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002026</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>6</line>
+      <code>000151</code>
+      <name>Растворитель 646, 1 л</name>
+      <article>RS-0646</article>
+      <unit>шт</unit>
+      <qtyAccount>70</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002033</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>7</line>
+      <code>000155</code>
+      <name>Гвоздь строительный 4,3×50 мм</name>
+      <article>GV-4350</article>
+      <unit>шт</unit>
+      <qtyAccount>1094</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002040</barcode>
+        <barcode>4600000002057</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>8</line>
+      <code>000159</code>
+      <name>Прожектор LED 50 Вт</name>
+      <article>PJ-0050</article>
+      <unit>шт</unit>
+      <qtyAccount>63</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002064</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>9</line>
+      <code>000163</code>
+      <name>Стяжка нейлоновая 200 мм (уп. 100)</name>
+      <article>ST-0200</article>
+      <unit>шт</unit>
+      <qtyAccount>243</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002071</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>10</line>
+      <code>000167</code>
+      <name>Перчатки х/б с ПВХ (пара)</name>
+      <article>PR-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>629</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002088</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>11</line>
+      <code>000171</code>
+      <name>Выключатель одноклавишный</name>
+      <article>VK-0001</article>
+      <unit>шт</unit>
+      <qtyAccount>103</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002095</barcode>
+        <barcode>4600000002101</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>12</line>
+      <code>000175</code>
+      <name>Смеситель для мойки</name>
+      <article>MX-0012</article>
+      <unit>шт</unit>
+      <qtyAccount>21</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002118</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>13</line>
+      <code>000179</code>
+      <name>Болт М10×60</name>
+      <article>BT-1060</article>
+      <unit>шт</unit>
+      <qtyAccount>394</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002125</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>14</line>
+      <code>000183</code>
+      <name>Автомат защиты C16</name>
+      <article>AV-C16</article>
+      <unit>шт</unit>
+      <qtyAccount>122</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002132</barcode>
+        <barcode>4600000002149</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>15</line>
+      <code>000187</code>
+      <name>Кисть флейцевая 50 мм</name>
+      <article>KS-0050</article>
+      <unit>шт</unit>
+      <qtyAccount>160</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002156</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>16</line>
+      <code>000191</code>
+      <name>Краска водоэмульсионная 15 л</name>
+      <article>KR-1515</article>
+      <unit>шт</unit>
+      <qtyAccount>14</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002163</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>17</line>
+      <code>000195</code>
+      <name>Труба ПП 25×3,5 мм, 2 м</name>
+      <article>PP-2520</article>
+      <unit>шт</unit>
+      <qtyAccount>119</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002170</barcode>
+        <barcode>4600000002187</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>18</line>
+      <code>000199</code>
+      <name>Щиток распределительный 12 модулей</name>
+      <article>SCH-12</article>
+      <unit>шт</unit>
+      <qtyAccount>13</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002194</barcode>
+        <barcode>4600000002200</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>19</line>
+      <code>000203</code>
+      <name>Кабель ВВГнг 3×1,5 (бухта 100 м)</name>
+      <article>KV-3150</article>
+      <unit>шт</unit>
+      <qtyAccount>20</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002217</barcode>
+      </barcodes>
+    </item>
+    <item>
+      <line>20</line>
+      <code>000207</code>
+      <name>Пакля сантехническая 100 г</name>
+      <article>PK-0100</article>
+      <unit>г</unit>
+      <qtyAccount>5897</qtyAccount>
+      <qtyFact/>
+      <barcodes>
+        <barcode>4600000002224</barcode>
+      </barcodes>
+    </item>
+  </items>
+</inventory>
