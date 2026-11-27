@@ -1,233 +1,135 @@
-# HANDOFF — POSTerminal (передача в новую сессию)
+# HANDOFF — POSTerminal
 
-**Дата:** 2026-11-25. **Рабочая папка:** `E:\Work\VSC\POSTerminal`.
+**Дата:** 2026-11-27. **Рабочая папка:** `E:\Work\VSC\POSTerminal`.
+**Состояние:** код v0.5 собран и проверен на ТСД; в манифесте всё ещё `versionName 0.4`
+(поднять при следующей сборке релиза).
 
-## Состояние проекта
+## Что за приложение
 
-- Android-приложение **POSTerminal** для ТСД UROVO: сбор штрихкодов встроенным
-  сканером, накопление сессии, выгрузка CSV для 1С.
-- Исходники — **Kotlin** (`app/src/main/java/ru/posterminal/`):
-  `MainActivity.kt` (журнал), `DocumentActivity.kt` (форма документа), `DocumentDb.kt`
-  (SQLite), `DocumentParser.kt`, `DocModels.kt`; `ScanStore.kt` — код v0.3, не используется.
-  Версия **0.4** (versionCode 4), APK `out\POSTerminal.apk` (~632 КБ).
-- **Проверено на двух устройствах** (пользователь сканировал, broadcast доходит):
-  - UROVO DT50S (Android 11, SDK 30, build RKQ1.210728.002, патч 2022-11-05)
-  - UROVO DT40 (Android 12, SDK 32, build SQ45T_RU_MYDE_WE__DS__R01_U_240618_01, экран 480×800, плотность 240)
-- Сканер: broadcast `android.intent.ACTION_DECODE_DATA`, extras `barcode_string`,
-  `barcode` (byte[]), `length`, `barcodeType`. Режим вывода **Intent output**:
-  DT50S переключали вручную (приложение Scanner → ⋮ → Basic Settings → Output mode),
-  DT40 был уже в Intent (путь там: «Настройки сканера → Режим ввода», UI бывает EN/RU).
-  Навигацию по настройкам сканера делали через adb + uiautomator dump + скриншоты.
-- Символики (проверено): id **8 = EAN-13**, id **12 = EAN-8**. Полная таблица —
-  в `docs/urovo-scan-api.md` (enum Symbology, int-значения не подтверждены).
-- Ресивер регистрируется **только в коде** (onResume/onPause); при уходе приложения
-  с экрана сканы теряются → для фонового приёма нужен foreground service (в плане).
+Kotlin-приложение для ТСД UROVO: журнал накладных-инвентаризаций из 1С, сканирование
+встроенным сканером, обмен результатами с POSCloud Server. Сборка **без Gradle** —
+`build.ps1` (aapt2 → kotlinc → d8 → zipalign → apksigner).
 
-## Сборка (без Gradle и Android Studio)
+Три экрана:
 
-`build.ps1` (сейчас цел, версия моя — проверена): aapt2 → kotlinc 2.1.0
-(`tools\kotlinc`, работает на JDK 11) → d8 (+kotlin-stdlib.jar) → zipalign → apksigner.
-JDK 11: `C:\Program Files\BellSoft\LibericaJDK-11-Full`. SDK:
-`C:\Users\Administrator\AppData\Local\Android\Sdk` (build-tools 35.0.0, platform android-34;
-в этой сессии `$env:LOCALAPPDATA` и `$env:APPDATA` ПУСТЫЕ — путь задавать явно).
-`build.ps1 -Install` — сборка+установка, но вызов adb внутри вложенного PowerShell
-иногда роняет исполнитель (exec_process_tree_termination_unconfirmed) — надёжнее
-собрать отдельно, потом `adb install -r out\POSTerminal.apk` отдельной командой.
-Предупреждения d8 про Kotlin 2.1-метаданные — не ошибки. Файл читается как UTF-8
-только с BOM (PS 5.1): после каждой правки перекодировать:
-`$t=[IO.File]::ReadAllText($p,[Text.Encoding]::UTF8); [IO.File]::WriteAllText($p,$t,(New-Object Text.UTF8Encoding($true)))`.
-
-Отладка: `adb logcat -s POSTerminal`. Очистка логов: `adb logcat -c` перед тестом.
-
-## GIGA IDE (SDK настроен 25.11.2026 16:17 — ЗАВЕРШЕНО)
-
-- GIGA IDE 2026.1 — форк IntelliJ IDEA Community (`productCode IC`, requires Java 21),
-  установлен в `E:\Program Files\GIGA IDE\GIGA IDE 2026.1` (запуск `bin\idea64.exe`).
-  Kotlin-плагин есть. Рантайм IDE — JBR 25.0.3.
-- Конфигурация проекта: `.idea/modules.xml`, `.idea/POSTerminal.iml`
-  (source root `app/src/main/java`, библиотеки `android-34` + `kotlin-stdlib`,
-  Kotlin-facet jvmTarget 1.8), `.idea/misc.xml` (output build/ide),
-  `.idea/encodings.xml`, `.idea/libraries/android_34.xml` и `kotlin_stdlib.xml`.
-  Библиотека android-34 указывает на
-  `C:/Users/Administrator/AppData/Local/Android/Sdk/platforms/android-34/android.jar`.
-- **SDK проекта: `project-jdk-name="24" project-jdk-type="JavaSDK"`** (JDK 24 из
-  `C:\Users\Administrator\AppData\Roaming\GIGAIDE\GIGAIDE-2026.1\options\jdk.table.xml`).
-  Проверено по логу: `setLanguageLevelInternal: JDK_24 default: true` — SDK реально
-  разворачивается, «<Отсутствует SDK>» больше нет. Прежнее состояние (там стоял
-  псевдо-SDK «Kotlin SDK» с `homePath="/"`) — в бэкапе `.idea/misc.xml.bak`.
-  В файле остался `languageLevel="JDK_11"`, `.iml` не перезаписывался — на сборку
-  это не влияет, APK собирает только `build.ps1` (JDK 11).
-- **Лог IDE:** `C:\Users\Administrator\AppData\Local\GIGAIDE\GIGAIDE-2026.1\log\idea.log`
-  (в Roaming — только конфиг/options; в Local — system, caches, log).
-- **Запуск IDE из шелла агента:** `$env:APPDATA` и `$env:LOCALAPPDATA` пусты, а `$env:PATH`
-  содержит устаревшую копию PATH с CRLF. Перед `Start-Process idea64.exe` собирать PATH
-  из реестра, иначе Go-плагин снова упадёт на разборе PATH:
-  `$env:PATH = (Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Control\Session Manager\Environment').Path + ';' + (Get-Item 'HKCU:\Environment').GetValue('Path',$null,'DoNotExpandEnvironmentNames')`
-- Папки проекта `.gigaide`/`.gigacode` — служебные, не трогать.
-
-## Исправлено 25.11.2026 — «Произошла ошибка IDE»
-
-- Причина: в **пользовательском** PATH (`HKCU\Environment\Path`) стоял символ CR после
-  `E:\Program Files\WorkAI\WorkAI\bin`. Go-плагин (0.2.236) разбирает PATH и падал:
-  `Illegal char <\n> at index 34: E:\Program Files\WorkAI\WorkAI\bin\n\go.exe` —
-  131 `SEVERE` за запуск. К проекту отношения не имела.
-- Исправлено: CR/LF удалён (`[Environment]::SetEnvironmentVariable('Path',$v,'User')`),
-  тип значения REG_SZ сохранён, все 54 записи на месте, отправлен `WM_SETTINGCHANGE`.
-  Бэкап исходной строки: `C:\Users\Administrator\path-hkcu-backup-20261125.txt`.
-- Проверено после перезапуска IDE (16:16): `SEVERE`/`ERROR` — **0**, `Illegal char` нет.
-  Осталось только безобидное: WARN GigaCode про сеть/JSON (`Failed to fetch inference
-  load metrics`, `Unexpected character '<'`) и штатный `InstanceNotOverridableException`.
-
-## v0.4 — документы (сделано 26.11.2026)
-
-- **БД:** `posterminal.db` (SQLite, `DocumentDb`): `documents`, `items`, `barcodes`,
-  `scan_log`; FK + каскад, WAL не включён (один поток записи).
-- **Экраны:** `MainActivity` — журнал; `DocumentActivity` — форма документа.
-  `MainActivity` остался лончером, `DocumentActivity` — `exported=false`.
-- **Импорт:** SAF `ACTION_OPEN_DOCUMENT` (кнопка «Файл», можно несколько файлов) и папка
-  обмена `Android/data/ru.posterminal/files/inbox` (кнопка «Папка»). Повторный импорт
-  того же `uuid` сохраняет введённый факт (по `code`) и признаки работы.
-- **Журнал:** поиск (номер/склад/название/наименование/артикул/код/штрихкод — LIKE + EXISTS),
-  фильтр статуса и периода, 5 сортировок, долгое нажатие — удаление.
-- **Форма:** сканирование по любому штрихкоду строки (+1 к факту), прогресс,
-  расхождения, «Начать работу» (`terminalId`, `startedAt`), «Закончить сбор»,
-  «Отменить скан» (через `scan_log`).
-
-### Проверено на DT40
-
-- импорт из папки: «Импортировано: 2 из 2»; карточки со статусами и прогрессом;
-- сканы `4600000000015` → факт 1 → 2, прогресс «1 из 8 (12%)», строка с расхождением;
-- отмена скана, «Начать работу» → «Закончить сбор» → статус «завершён» в журнале;
-- фильтры «Готово»/«Новые»/«Все» и поиск по штрихкоду и номеру — отрабатывают;
-- SAF-пикер открывается (`documentsui.PickActivity`), выбор файлов вручную не прогоняли.
-
-### Грабли тестирования
-
-- **Не отправлять** синтетический broadcast через adb:
-  `am broadcast -a android.intent.ACTION_DECODE_DATA` роняет системный сервис сканера
-  `rs.core:remote` (ANR в `UrovoBarcode.onReceive`). Тестировать реальным сканом.
-  Внимание: разные строки — правильный action `android.intent.ACTION_DECODE_DATA`,
-  а не `android.intent.action.ACTION_DECODE_DATA`.
-- `DocumentActivity` не exported → `am start` из shell запрещён (Permission Denial),
-  открывать только через журнал.
-- Часы DT40 — июнь 2024, поэтому фильтры «Сегодня/7 дней/30 дней» дают пустой список
-  при документах от 2026 — не баг фильтра, а сбитые часы (включить автодату).
-
-## Обмен с POSCloud Server (сделано 26.11.2026)
-
-Прямой обмен по сети вместо общих папок: Android-песочница не даёт двум
-приложениям видеть файлы друг друга (проверено: чужие файлы в `Download` не видны,
-`EACCES` на чтение/изменение/переименование), поэтому POSCloud-клиент на ТСД не нужен.
-
-- **Клиент:** `PosCloudApi.kt` — `/pair`, `/whoami`, `/list`, `/download`, `/upload`,
-  `/delete`; TLS с проверкой SHA-256 отпечатка в TrustManager.
-- **Настройки:** `PosCloudSettings.kt` (SharedPreferences) + провижининг файлом
-  `Android/data/ru.posterminal/files/poscloud.json` (пример — `docs/provisioning-example.json`).
-- **Экран:** `SyncActivity.kt` («Обмен» в шапке журнала): подключение по коду,
-  проверка связи, приём из `tsd/in`, отправка в `tsd/out`.
-- **Выгрузка:** `DocumentWriter.kt` собирает JSON с `qtyFact` и флагами;
-  `DocumentDb.state/pendingUpload/markUploaded`.
-- В манифесте: `INTERNET`, `usesCleartextTraffic`, активность `SyncActivity`.
-
-### Проверено на живом сервере (193.7.203.222:8090)
-
-- `/pair` по коду подключения → токен устройства `POSTerminal-DT40`;
-- `/whoami` → пользователь `rezLinux`; `/list` → 206 файлов;
-- файл, положенный в `E:\Cloud\POSCloud\tsd\in\`, доехал до сервера десктоп-клиентом
-  и импортирован ТСД («~ ИНВ-000125 (5 строк)»), после импорта удалён с сервера —
-  десктоп-клиент убрал его и локально;
-- результат `ИНВ-000123` ушёл в `tsd/out/<uuid>.json` и появился в
-  `E:\Cloud\POSCloud\tsd\out\` с `qtyFact`, `terminalId=DT40-8d78c1e5`,
-  `workStarted=true`.
-
-### Грабли
-
-- **На ТСД не было сети** (Wi-Fi выключен, `Network is unreachable`) — проверяли через
-  `adb reverse tcp:18090 tcp:18090` + локальный релей `build/relay.py` на ПК.
-  Для реальной работы нужен Wi-Fi/мобильная сеть на терминале.
-- `/whoami` отдаёт `{"user","name"}`, а не `userName` — парсить `name`.
-- В `HttpURLConnection` нельзя ставить заголовки после `connect()`: отпечаток
-  проверяется в `TrustManager`, а не после подключения.
-- Часы ТСД по-прежнему 2024 год → `startedAt` в выгрузке неверный.
-- Код подключения одноразовый: после успешного `/pair` приложение его стирает.
-## Правила совместной работы (важно)
-
-- Пользователь правит код в **GIGA IDE** (там же GigaCode AI). APK собирает ТОЛЬКО
-  `build.ps1` — кнопка Build в IDE APK не делает. После правок пользователя —
-  пересобрать и переустановить (`adb install -r`).
-- Файл на диске = источник истины; перед правками перечитывать (мог править GigaCode).
-- Не редактировать один файл одновременно в двух редакторах.
-
-## Запуск и отладка (сделано 25.11.2026)
-
-Готовые конфигурации в `.run/` (тип Shell Script, интерпретатор
-`C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe` с
-`-NoProfile -ExecutionPolicy Bypass -File`):
-
-| Файл | Команда |
+| Класс | Что делает |
 |---|---|
-| `Собрать APK.run.xml` | `build.ps1` |
-| `Собрать и установить.run.xml` | `build.ps1 -Install` |
-| `Установить APK.run.xml` | `scripts\install-apk.ps1` |
-| `Запустить приложение.run.xml` | `scripts\run-app.ps1` (`am start -n ru.posterminal/.MainActivity`) |
-| `logcat POSTerminal.run.xml` | `scripts\logcat.ps1` (терминал) |
-| `Отладка - logcat с очисткой.run.xml` | `scripts\logcat.ps1 -Clear` (терминал) |
-| `Инфо об устройстве.run.xml` | `scripts\device-info.ps1` |
-| `Собрать debug APK.run.xml` | `build.ps1 -DebugMode` |
-| `Отладка - подготовить устройство.run.xml` | `scripts\debug-attach.ps1` |
-| `Отладка (JDWP 8700).run.xml` | type="Remote", localhost:8700 |
-| `Отладка - отсоединиться.run.xml` | `scripts\debug-detach.ps1` |
+| `MainActivity` | журнал документов: поиск, фильтры (статус/период), сортировка, импорт файлов, удаление |
+| `DocumentActivity` | форма документа: шапка, прогресс, табличная часть, сканирование, «Начать работу» / «Закончить сбор» |
+| `SyncActivity` | обмен с POSCloud Server: подключение по коду, проверка связи, приём из `tsd/in`, отправка в `tsd/out` |
 
-- Скрипты в `scripts/`, общий помощник `scripts/adb.ps1`: ищет adb в Android SDK
-  (через `[Environment]::GetFolderPath('LocalApplicationData')`, не через
-  `$env:LOCALAPPDATA` — он бывает пустым), затем в PATH. Все .ps1 — **UTF-8 с BOM**
-  (иначе PS 5.1 ломает кириллицу) + `[Console]::OutputEncoding = UTF8` для консоли IDE.
-- Сверено с байткодом плагина `sh-plugin`: `ShConfigurationType`, опции
-  `SCRIPT_PATH`, `INDEPENDENT_SCRIPT_PATH`, `SCRIPT_OPTIONS`,
-  `SCRIPT_WORKING_DIRECTORY`, `INTERPRETER_PATH`, `INTERPRETER_OPTIONS`,
-  `EXECUTE_SCRIPT_FILE`, `EXECUTE_IN_TERMINAL`.
-- Проверено: все 7 конфигураций IDE разобрала (`workspace.xml` →
-  `<component name="RunManager" selected="Shell Script.Собрать APK">`), ошибок
-  загрузки в `idea.log` нет. Команды прогнаны вживую: сборка → 608.4 КБ,
-  `adb install -r` → Success, `am start` → старт активити, logcat ловит тег
-  `POSTerminal` (проверено `adb shell log -t POSTerminal ...`).
-- **Пошаговая отладка (JDWP) — сделана и проверена 25.11.2026.**
-  - `build.ps1 -DebugMode` → `aapt2 link --debug-mode` (в APK `application-debuggable`).
-  - `scripts\debug-attach.ps1`: `run-as` проверка, `am set-debug-app -w`, `am start`,
-    ожидание `pidof`, `adb forward tcp:8700 jdwp:<pid>`. `scripts\debug-detach.ps1` снимает всё.
-  - Конфигурации: «Собрать debug APK», «Отладка - подготовить устройство»,
-    «Отладка (JDWP 8700)» (type="Remote", localhost:8700, `<module name="POSTerminal"/>`),
-    «Отладка - отсоединиться».
-  - Библиотека `app-classes` (`.idea/libraries/app_classes.xml` → `build/classes.jar`)
-    подключена в модуль: без неё отладчик не найдёт классы и брейкпоинты не встанут.
-    `build/` чистится каждой сборкой → APK надо пересобрать перед отладкой.
-  - Проверено на DT40: handshake `JDWP-Handshake` на `localhost:8700` возвращает эхо
-    (то есть отладчик действительно может подключиться). Сами брейкпоинты в IDE
-    программно не проверить — нужен твой запуск Debug.
-  - Шаги в README (раздел «Запуск и отладка»).
-  - Найдено по пути: PowerShell парсит флаги adb (`-w`, `-r`, `-s`, `--remove`) как
-    свои параметры — в скриптах они всегда в кавычках: `Invoke-Adb install '-r' $apk`.
-- Известный фон: плагин **Natural Languages** падает с `SEVERE ...
-  Spelling.MISPLACED_SPACE in Russian` на русском тексте репозитория (5–10 записей
-  за запуск, к работе не относится). Лечится отключением плагина или инспекции Typo.
-## Дорожная карта
+## Тулчейн и сборка
 
-- [x] v0.1 приём скана (демо), v0.2 накопитель+CSV, v0.3 порт на Kotlin
-- [x] v0.4 накладные из 1С, SQLite-хранилище, журнал с поиском и фильтрами,
-      форма документа со сканированием (см. раздел ниже)
-- [ ] v0.5 выгрузка результата: тот же файл с `qtyFact` и флагами (JSON/XML),
-      ручное редактирование количества, `uploadedTo1C`
-- [ ] v0.6 ручное количество для весовых (г), поиск по штрихкоду в форме, foreground service
-- Ждём от пользователя: тест v0.3 на DT40 (сканы ×2 + «Выгрузить CSV»), формат
-  выгрузки номенклатуры из их 1С. 25.11 DT40 подключён по USB (`01892434007451`),
-  v0.3 установлена, но **часы сбиты сильнее: `Tue Jun 18 15:36 MSK 2024`** — включить
-  автодату, иначе таймштампы в CSV неверные.
-- git: репозиторий инициализирован, **коммитов ноль**, всё untracked — откат только
-  ручными бэкапами (`.idea/misc.xml.bak` и т.п.).
+- JDK 11: `C:\Program Files\BellSoft\LibericaJDK-11-Full`.
+- Android SDK: `C:\Users\Administrator\AppData\Local\Android\Sdk` (build-tools 35.0.0, platform android-34).
+- kotlinc 2.1.0: `tools\kotlinc` (работает на JDK 11).
+- В шелле агента `$env:LOCALAPPDATA` и `$env:APPDATA` **пустые** — пути задавать явно.
+- `build.ps1` — сборка; `-DebugMode` → APK с `android:debuggable="true"`; `-Install` иногда
+  роняет исполнитель, надёжнее собрать и отдельно `adb install -r out\POSTerminal.apk`.
+- **PS 5.1 и UTF-8:** все `.ps1` должны быть **с BOM**, иначе кириллица ломается; после
+  любой правки перекодировать: `[IO.File]::WriteAllText($p,$t,(New-Object Text.UTF8Encoding($true)))`.
+- Версия правится в двух местах: `AndroidManifest.xml` (`versionCode/versionName`) и
+  `build.ps1` (`--version-code 4 --version-name "0.4"`).
+- `.kt` — UTF-8 без BOM (их читает kotlinc), `build.ps1` — с BOM.
+
+## Проверка на устройстве
+
+- Подключён **DT40** (Android 12, SDK 32), серийник `01892434007451`, USB.
+- Логи: `adb logcat -s POSTerminal:V` (журнал/скан), `POSTerminalSync:V` (обмен), `AndroidRuntime:E` (падения).
+- Скриншоты: только через `cmd.exe /c "adb exec-out screencap -p > file.png"` — перенаправление
+  `>` в PowerShell портит PNG.
+- **Часы ТСД сбиты** (2024-06-20) → все таймстампы в документах и `startedAt` неверные.
+- **Wi-Fi на ТСД был выключен** — обмен проверяли через туннель (см. ниже). Для реальной
+  работы сеть на терминале обязательна.
+
+## Сканер
+
+- Broadcast `android.intent.ACTION_DECODE_DATA`, extras: `barcode_string`, `barcode` (byte[]),
+  `length`, `barcodeType`. Ресивер регистрируется **только в коде** (onResume/onPause).
+- Проверенные символики: `8 = EAN-13`, `12 = EAN-8`.
+- **Не отправлять синтетический broadcast через adb** (`am broadcast -a android.intent.ACTION_DECODE_DATA`):
+  это роняет системный сервис сканера `rs.core:remote` (ANR). Сканировать только реальным сканером.
+- `DocumentActivity` и `SyncActivity` — `exported=false`, поэтому `am start` из shell запрещён;
+  открывать через журнал.
+
+## Данные
+
+- SQLite `posterminal.db`: `documents`, `items`, `barcodes`, `scan_log` (см. `DocumentDb.kt`).
+  Статусы: `0` новый, `1` в работе, `2` завершён. `qty_fact IS NULL` = «не считали».
+- Формат накладной — `docs/inventory-document.md`; образцы в `data/` (11 документов, JSON + XML,
+  имя файла = UUID), генератор `tools/gen-invoices.ps1`.
+
+## Обмен с POSCloud Server (v0.5)
+
+- Файлы: `PosCloudApi.kt` (запросы), `PosCloudSettings.kt` (SharedPreferences + провижининг),
+  `SyncActivity.kt` (экран), `DocumentWriter.kt` (JSON результата).
+- API сервера: `POST /pair {code, deviceName}` → токен; `GET /whoami` → `{"user","name"}`;
+  `GET /list` → `{"files":[{name,size,mtime}]}`; `GET /download?name=`, `POST /upload?name=`
+  (тело), `DELETE /delete?name=`. Авторизация — `Authorization: Bearer <токен>`.
+- TLS: сертификат проверяется по SHA-256 отпечатку **в TrustManager** (после `connect()`
+  заголовки ставить нельзя — на этом уже спотыкались).
+- Настройка терминала: экран «Обмен» → вставить `poscloud://connect?...` → «Подключиться по коду».
+  Для партии — файл `poscloud.json` в `Android/data/ru.posterminal/files/` (пример:
+  `docs/provisioning-example.json`), приложение подхватит при открытии экрана.
+- Токен хранится только в настройках приложения; в репозиторий не попадает.
+- **Проверено на живом сервере** `193.7.203.222:8090`: пара по коду, `whoami` → `rezLinux`,
+  `list` → 206 файлов, импорт файла из `tsd/in` (десктоп-клиент положил его в `E:\Cloud\POSCloud\tsd\in`),
+  выгрузка результата в `tsd/out` — файл доехал до `E:\Cloud\POSCloud\tsd\out`.
+- **Проверка без сети на ТСД:** `python build/relay.py` на ПК (слушает 127.0.0.1:18090 →
+  сервер) + `adb reverse tcp:18090 tcp:18090`, в настройках приложения host/port = `127.0.0.1:18090`.
+  После теста: `adb reverse --remove-all`, релей остановить.
+
+## Git
+
+- `origin` → `https://github.com/reznikov73/POSTerminal.git`,
+  `gitverse` → `https://gitverse.ru/reznikov_a/POSTerminal.git`, ветка `main`.
+- `.gitignore`: `build/`, `out/`, `tools/kotlinc/`, `tools/*.zip`, `debug.keystore`, `.zwork/`,
+  `.gigaide/`, `.gigacode/`, `*.bak`.
+- Пушить: `git push origin main` и `git push gitverse main` (upstream — `origin`).
+
+## GIGA IDE (настройка завершена)
+
+- SDK проекта — JDK 24 (`project-jdk-name="24"` в `.idea/misc.xml`, бэкап `misc.xml.bak`).
+- Лог IDE: `C:\Users\Administrator\AppData\Local\GIGAIDE\GIGAIDE-2026.1\log\idea.log`
+  (в Roaming только конфиг).
+- Запуск из шелла агента: `$env:APPDATA`/`LOCALAPPDATA` пусты, а `$env:PATH` несёт устаревший
+  CRLF — PATH собирать из реестра, иначе Go-плагин падает.
+- Конфигурации запуска — `.run/` (Shell Script + PowerShell): сборка, установка, запуск,
+  logcat, инфо об устройстве, отладка.
+- JDWP-отладка: `.run/Отладка (JDWP 8700).run.xml` + `scripts/debug-attach.ps1`
+  (`am set-debug-app -w`, `adb forward tcp:8700 jdwp:<pid>`); проверено рукопожатием.
+
+## Правила совместной работы
+
+- Пользователь правит код в GIGA IDE (там же GigaCode). **Файл на диске — источник истины**:
+  перед правками перечитывать.
+- APK собирает **только** `build.ps1`; кнопка Build в IDE APK не делает.
+- Не редактировать один файл в двух редакторах одновременно.
+- После правок — пересобрать и переустановить, проверить на ТСД.
+
+## Известные шумы (не наши баги)
+
+- Плагин **Natural Languages** в IDE пишет `SEVERE … Spelling.MISPLACED_SPACE in Russian`
+  на русском тексте репозитория — на работу не влияет.
+- `d8` предупреждает про kotlin-metadata Kotlin 2.1 — безвредно.
+- В логах ТСД постоянно светится `mm-camera … SOF Freeze` и `LOWI-Scan` — к приложению не относятся.
+
+## Что дальше (по приоритету)
+
+1. Включить Wi-Fi на ТСД и прогнать обмен без туннеля — это единственная непроверенная часть.
+2. Поднять версию до 0.5 (`AndroidManifest.xml` + `build.ps1`), собрать и поставить.
+3. Автообмен: при открытии приложения и после «Закончить сбор»; позже — foreground service.
+4. Ручной ввод количества в форме документа (критично для весовых «г»: скан даёт +1 грамм).
+5. Косметика `SyncActivity`: подписи полей (hint исчезает при заполненном значении), компактнее под 480×800.
+6. Удалить `ScanStore.kt` (мёртвый код v0.3) — только по согласованию с пользователем.
+7. Перенести/обновить `docs/file-delivery.md`: папочная схема отклонена, актуален только обмен по сети.
 
 ## Материалы
 
-- `README.md` — сборка, структура, контракт сканера, формат CSV, правила GIGA IDE.
-- `docs/urovo-dt50-specs.md` — спецификация DT50/DT50S с источниками.
-- `docs/urovo-scan-api.md` — API сканера + раздел «ПРОВЕРЕНО НА РЕАЛЬНОМ DT50S» (§0.1).
-- Память workspace: запись об актуальном состоянии (Kotlin, v0.3, toolchain).
+- `README.md` — сборка, структура, экраны, формат CSV/документа, обмен, правила IDE.
+- `docs/inventory-document.md` — формат накладной (JSON/XML), поля, жизненный цикл флагов.
+- `docs/file-delivery.md` — исследование доставки файлов (папочная схема и почему от неё отказались).
+- `docs/provisioning-example.json` — пример файла настройки обмена.
+- `docs/urovo-scan-api.md`, `docs/urovo-dt50-specs.md` — сканер и железо.
+- `data/` — образцы накладных; `tools/gen-invoices.ps1` — генератор.
+- `.run/`, `scripts/` — конфигурации запуска и помощники (adb, logcat, отладка).
